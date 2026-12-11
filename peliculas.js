@@ -2716,4 +2716,18 @@ const baseDeDatos = [
         coincidencia: "8.9/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P213", 
+        titulo: "Iron Man", 
+        poster: "https://www.themoviedb.org/t/p/w600_and_h900_face/bFj7XRg5avQDvuvWaag3IttjEAw.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/d2Tlb0lCms7Y1VNhWR239Gakjjm.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/IRNMN084K.mkv", 
+        descripcion: "Tony Stark enfrenta su pasado, construye una armadura avanzada y combate el mal mundial como Iron Man.", 
+        fecha: "2008", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "8.9/10",
+        calidad: "HD"
+    },
 ];
