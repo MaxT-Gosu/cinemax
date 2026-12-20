@@ -2831,15 +2831,29 @@ const baseDeDatos = [
     {
 	 
         id: "P221", 
-        titulo: "Capitán América: El primer vengado", 
+        titulo: "Capitán América: El primer vengador", 
         poster: "https://image.tmdb.org/t/p/original/jB4WRGpUVLzTPwYZf3foY5GQnJr.jpg", 
         bg: "https://image.tmdb.org/t/p/original/ccyxp2UwZ5TAXVicDfnPiRGxY2q.jpg", 
         video: "https://CINEMAX.b-cdn.net/Cinemax/CPTNAMREPV-1080.mkv", 
         descripcion: "Steve Rogers, rechazado por su salud, se convierte en Capitán América mediante un experimento y combate el mal como líder de los Vengadores.", 
-        fecha: "2021", 
+        fecha: "2011", 
         tags: "Acción, Ciencia ficción y Aventura",
         etiqueta: "Estreno",
         coincidencia: "7.1/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P222", 
+        titulo: "Capitán América: El Soldado de Invierno", 
+        poster: "https://image.tmdb.org/t/p/original/7YIqWtYTsUQXlgyAw4Twcuqrwmk.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/ku1lKmW4iCbHNixRntDgcCdMyNs.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/CPTNAMR2YESDI-1080.mkv", 
+        descripcion: "Capitán América, Viuda Negra y un nuevo aliado, Falcon, se enfrentan a un enemigo inesperado mientras intentan sacar a la luz una conspiración que pone en riesgo al mundo.", 
+        fecha: "2014", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "7.8/10",
         calidad: "HD"
     },
 ];
