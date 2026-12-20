@@ -2730,4 +2730,18 @@ const baseDeDatos = [
         coincidencia: "8.9/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P214", 
+        titulo: "Iron Man 2", 
+        poster: "https://image.tmdb.org/t/p/original/ayyJVOV5I4MGjti7nIHC3mVCagR.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/afnxVDpBRBmVaPdnv7zWuQOVCB5.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/IRNMN2101080.mkv", 
+        descripcion: "Tony Stark resiste compartir tecnología Iron Man, temiendo consecuencias peligrosas.", 
+        fecha: "2010", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "6.9/10",
+        calidad: "HD"
+    },
 ];
