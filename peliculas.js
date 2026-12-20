@@ -2656,7 +2656,7 @@ const baseDeDatos = [
         descripcion: "Tommy busca salvar a Isabel mientras explora un mundo fantástico inspirado en su relato sobre inmortalidad.", 
         fecha: "2006", 
         tags: "Drama, Ciencia ficción y Romance",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.9/10",
         calidad: "HD"
     },
@@ -2670,7 +2670,7 @@ const baseDeDatos = [
         descripcion: "Los Vengadores, devastados por la derrota, viajan al pasado para revertir el chasquido de Thanos y restaurar el equilibrio.", 
         fecha: "2019", 
         tags: "Aventura, Ciencia ficción y Acción",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "8.9/10",
         calidad: "HD"
     },
@@ -2684,7 +2684,7 @@ const baseDeDatos = [
         descripcion: "El príncipe Vlad II, maldecido a la vida eterna, busca su amor perdido tras renunciar a Dios.", 
         fecha: "2025", 
         tags: "Terror, Fantasía y Romance",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "8.1/10",
         calidad: "HD"
     },
@@ -2698,7 +2698,7 @@ const baseDeDatos = [
         descripcion: "A principios del siglo XXI, los Replicantes Nexus-6 fueron creados como trabajadores esclavos y posteriormente proscritos tras una rebelión.", 
         fecha: "1982", 
         tags: "Ciencia ficción, Drama y Suspense",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.9/10",
         calidad: "HD"
     },
@@ -2712,7 +2712,7 @@ const baseDeDatos = [
         descripcion: "Treinta años después de Blade Runner, el oficial K descubre un secreto que amenaza la sociedad y busca a Rick Deckard.", 
         fecha: "2017", 
         tags: "Ciencia ficción y Drama",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "8.9/10",
         calidad: "HD"
     },
@@ -2742,6 +2742,34 @@ const baseDeDatos = [
         tags: "Acción, Ciencia ficción y Aventura",
         etiqueta: "Estreno",
         coincidencia: "6.9/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P215", 
+        titulo: "Iron Man 3", 
+        poster: "https://image.tmdb.org/t/p/original/ayyJVOV5I4MGjti7nIHC3mVCagR.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/afnxVDpBRBmVaPdnv7zWuQOVCB5.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/IRNMN2101080.mkv", 
+        descripcion: "Tony Stark resiste compartir tecnología Iron Man, temiendo consecuencias peligrosas.", 
+        fecha: "2010", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "6.9/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P216", 
+        titulo: "El increíble Hulk", 
+        poster: "https://image.tmdb.org/t/p/original/rCTSJzsU2GkH5uLwP1RFb3OjtLs.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/jPu8yiadqgzwFPGKJmGo637ASVP.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/ELICRBLHLK-1080.mkv", 
+        descripcion: "Bruce Banner busca una cura mientras huye del ejército y añora a Betty; enfrentará en Nueva York a Emil Blonsky, convertido en Abominación.", 
+        fecha: "2008", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "6.3/10",
         calidad: "HD"
     },
 ];
