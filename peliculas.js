@@ -2772,4 +2772,32 @@ const baseDeDatos = [
         coincidencia: "6.3/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P217", 
+        titulo: "Thor", 
+        poster: "https://image.tmdb.org/t/p/original/qFAVW4XJaxhj7PcpiUI5hhO9bOX.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/THR1-1080.mkv", 
+        descripcion: "Thor aprende humildad en la Tierra y descubre qué significa ser un verdadero héroe.", 
+        fecha: "2011", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "6.9/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P218", 
+        titulo: "Thor: el mundo oscuro", 
+        poster: "https://image.tmdb.org/t/p/original/cs5YLwGBCJBold74avD3NecO5Zc.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/5QEOy0QEpad9QsXeMxuGHPXMale.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/THR2UNMDOSC-1080.mkv", 
+        descripcion: "Thor enfrenta a Malekith, emprende un peligroso viaje y Jane sacrifica todo para salvar el universo.", 
+        fecha: "2013", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "6.5/10",
+        calidad: "HD"
+    },
 ];
