@@ -2800,4 +2800,46 @@ const baseDeDatos = [
         coincidencia: "6.5/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P219", 
+        titulo: "Thor: Ragnarok", 
+        poster: "https://image.tmdb.org/t/p/original/bYXcvOcg08MXBiDVR7giqUjJ0lg.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/vLmHH8jAy8Jq8uBsLucd3592WGh.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/THRRGNRK171080.mkv", 
+        descripcion: "Thor lucha por escapar, detener a Hela y salvar Asgard, enfrentándose a Hulk.", 
+        fecha: "2017", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "6.3/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P220", 
+        titulo: "Thor: Love and Thunder", 
+        poster: "https://image.tmdb.org/t/p/original/jreWbt8Wu52kAkYPJhejrirl7vR.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/2aX64bvBl8EsDezggoWKtRWCc24.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/THRAMRYTRN221080.mkv", 
+        descripcion: "Thor busca la paz interior, pero Gorr amenaza a los dioses; junto a Valkiria, Korg y Jane, emprende una aventura cósmica.", 
+        fecha: "2022", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "6.1/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P221", 
+        titulo: "Capitán América: El primer vengado", 
+        poster: "https://image.tmdb.org/t/p/original/jB4WRGpUVLzTPwYZf3foY5GQnJr.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/ccyxp2UwZ5TAXVicDfnPiRGxY2q.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/CPTNAMREPV-1080.mkv", 
+        descripcion: "Steve Rogers, rechazado por su salud, se convierte en Capitán América mediante un experimento y combate el mal como líder de los Vengadores.", 
+        fecha: "2021", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "7.1/10",
+        calidad: "HD"
+    },
 ];
