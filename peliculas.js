@@ -2856,4 +2856,46 @@ const baseDeDatos = [
         coincidencia: "7.8/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P223", 
+        titulo: "Guardianes de la galaxia", 
+        poster: "https://image.tmdb.org/t/p/original/1v2d0ysTQHja2HzJjG1sCdUSkM1.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/ko4N6wWp0UYlMmsVyfIfLyRAZtP.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/GRDNSDLGLX-1080.mkv", 
+        descripcion: "Peter Quill reúne a inadaptados espaciales para proteger una esfera poderosa, enfrentarse a Ronan y salvar la galaxia.", 
+        fecha: "2014", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "8.1/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P224", 
+        titulo: "Guardianes de la galaxia Vol. 2", 
+        poster: "https://image.tmdb.org/t/p/original/yHUpDiTxxNwn3riYx934AWj0njK.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/xpFIaHL7Rm5kKLcEPDEMpjh4Xq6.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/GRDNSDLGLX2-1080.mkv", 
+        descripcion: "Los Guardianes enfrentan amenazas, descubren orígenes y fortalecen su familia cósmica unida.", 
+        fecha: "2017", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "7.6/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P225", 
+        titulo: "Guardianes de la galaxia Vol. 3", 
+        poster: "https://image.tmdb.org/t/p/original/uyh673GUi1MBHMlisNBfOeNl70O.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/A7JQ7MIV5fkIxceI5hizRIe6DRJ.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/RDNSDLGLX323IMX1080.mkv", 
+        descripcion: "Los Guardianes arriesgan su futuro al enfrentarse al pasado de Rocket para salvarlo.", 
+        fecha: "2023", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "7.9/10",
+        calidad: "HD"
+    },
 ];
