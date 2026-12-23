@@ -2726,7 +2726,7 @@ const baseDeDatos = [
         descripcion: "Tony Stark enfrenta su pasado, construye una armadura avanzada y combate el mal mundial como Iron Man.", 
         fecha: "2008", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "8.9/10",
         calidad: "HD"
     },
@@ -2740,7 +2740,7 @@ const baseDeDatos = [
         descripcion: "Tony Stark resiste compartir tecnología Iron Man, temiendo consecuencias peligrosas.", 
         fecha: "2010", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "6.9/10",
         calidad: "HD"
     },
@@ -2754,7 +2754,7 @@ const baseDeDatos = [
         descripcion: "Tony Stark resiste compartir tecnología Iron Man, temiendo consecuencias peligrosas.", 
         fecha: "2010", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "6.9/10",
         calidad: "HD"
     },
@@ -2768,7 +2768,7 @@ const baseDeDatos = [
         descripcion: "Bruce Banner busca una cura mientras huye del ejército y añora a Betty; enfrentará en Nueva York a Emil Blonsky, convertido en Abominación.", 
         fecha: "2008", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "6.3/10",
         calidad: "HD"
     },
@@ -2782,7 +2782,7 @@ const baseDeDatos = [
         descripcion: "Thor aprende humildad en la Tierra y descubre qué significa ser un verdadero héroe.", 
         fecha: "2011", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "6.9/10",
         calidad: "HD"
     },
@@ -2810,7 +2810,7 @@ const baseDeDatos = [
         descripcion: "Thor lucha por escapar, detener a Hela y salvar Asgard, enfrentándose a Hulk.", 
         fecha: "2017", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "6.3/10",
         calidad: "HD"
     },
@@ -2824,7 +2824,7 @@ const baseDeDatos = [
         descripcion: "Thor busca la paz interior, pero Gorr amenaza a los dioses; junto a Valkiria, Korg y Jane, emprende una aventura cósmica.", 
         fecha: "2022", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "6.1/10",
         calidad: "HD"
     },
@@ -2838,7 +2838,7 @@ const baseDeDatos = [
         descripcion: "Steve Rogers, rechazado por su salud, se convierte en Capitán América mediante un experimento y combate el mal como líder de los Vengadores.", 
         fecha: "2011", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.1/10",
         calidad: "HD"
     },
@@ -2852,7 +2852,7 @@ const baseDeDatos = [
         descripcion: "Capitán América, Viuda Negra y un nuevo aliado, Falcon, se enfrentan a un enemigo inesperado mientras intentan sacar a la luz una conspiración que pone en riesgo al mundo.", 
         fecha: "2014", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.8/10",
         calidad: "HD"
     },
@@ -2896,6 +2896,20 @@ const baseDeDatos = [
         tags: "Acción, Ciencia ficción y Aventura",
         etiqueta: "Estreno",
         coincidencia: "7.9/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P226", 
+        titulo: "Black Panther", 
+        poster: "https://image.tmdb.org/t/p/original/rIMvirwh8qCLmwA0dkV2e73Qtwq.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/fIsdDajLBFg3UzGT5KClRQBq3rn.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/PNTRNGR-1080.mkv", 
+        descripcion: "T’Challa enfrenta a un enemigo que amenaza Wakanda y el mundo entero.", 
+        fecha: "2018", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "7.4/10",
         calidad: "HD"
     },
 ];
