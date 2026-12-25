@@ -2918,12 +2918,40 @@ const baseDeDatos = [
         titulo: "Doctor Strange", 
         poster: "https://image.tmdb.org/t/p/original/drbrMcU7oDleH0wl9MyRJr23C9h.jpg", 
         bg: "https://image.tmdb.org/t/p/original/qUv51IFUvVRAP2379ThmA3eLJx6.jpg", 
-        video: "https://CINEMAX.b-cdn.net/Cinemax/PNTRNGR-1080.mkv", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/DCTRSTRNG-1080.mkv", 
         descripcion: "Tras un accidente, Stephen Strange descubre un enclave místico y combate fuerzas oscuras como hechicero poderoso.", 
         fecha: "2016", 
         tags: "Acción, Ciencia ficción y Aventura",
         etiqueta: "Estreno",
         coincidencia: "7.4/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P228", 
+        titulo: "Thunderbolts", 
+        poster: "https://image.tmdb.org/t/p/original/tAivAejCSq17y8e2qgKVJPi791.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/wSdWEc1G3OUWg8HAzNLqOZ9Gd43.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/DCTRSTRNG-1080.mkv", 
+        descripcion: "Supervillanos reclutados enfrentan una misión mortal y sus oscuros pasados.", 
+        fecha: "2025", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "7.3/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P229", 
+        titulo: "Doctor Strange en el multiverso de la locura", 
+        poster: "https://image.tmdb.org/t/p/original/evqNkeT0xxIXllE36RnrUXuUwDQ.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/51wwXoVKpS6oJMbz03qvN0Hxt99.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/Doctor%20Strange%20en%20el%20multiverso%20de%20la%20locura%20BD1080.atomohd.art.mkv", 
+        descripcion: "Doctor Strange explora realidades alternativas con aliados místicos para enfrentar a un misterioso adversario.", 
+        fecha: "2022", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "7.2/10",
         calidad: "HD"
     },
 ];
