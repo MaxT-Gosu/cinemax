@@ -1266,12 +1266,12 @@ const baseDeDatos = [
         titulo: "Drive", 
         poster: "https://www.themoviedb.org/t/p/w600_and_h900_face/uC6ykM4OcOaxS7mLMdF7eebdk1Z.jpg", 
         bg: "https://image.tmdb.org/t/p/original/hoyAALgfmjMEK7O1wZ4r8wT91RP.jpg", 
-        video: "https://www.burstcloud.co/embed/fe946596c55bbaabd34e9937b5cf07faa34e40977a0cbd3037fc2faa1b3696e9/drive.mp4", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/DRVELESCP111080.mkv", 
         descripcion: "Un misterioso doble de acción de Hollywood que trabaja como conductor de huida para criminales ve cómo su vida se complica peligrosamente al intentar ayudar al esposo de su vecina.", 
         fecha: "2011", 
         tags: "Drama, Suspenso, Crimen",
         etiqueta: "",
-        coincidencia: "7.5/10",
+        coincidencia: "8.0/10",
         calidad: "HD"
     },
 	{ 
@@ -2741,21 +2741,21 @@ const baseDeDatos = [
         fecha: "2010", 
         tags: "Acción, Ciencia ficción y Aventura",
         etiqueta: "",
-        coincidencia: "6.9/10",
+        coincidencia: "7.1/10",
         calidad: "HD"
     },
     {
 	 
         id: "P215", 
         titulo: "Iron Man 3", 
-        poster: "https://image.tmdb.org/t/p/original/ayyJVOV5I4MGjti7nIHC3mVCagR.jpg", 
-        bg: "https://image.tmdb.org/t/p/original/afnxVDpBRBmVaPdnv7zWuQOVCB5.jpg", 
+        poster: "https://image.tmdb.org/t/p/original/fnV1OUMdI7wReVkkk6LyIQQAFfc.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/kDIyCKy03Qe0xgDgnB9KfdSh0zu.jpg", 
         video: "https://CINEMAX.b-cdn.net/Cinemax/IRNMN3131080.mkv", 
-        descripcion: "Tony Stark resiste compartir tecnología Iron Man, temiendo consecuencias peligrosas.", 
+        descripcion: "Tony Stark busca vengar su mundo destruido, sobreviviendo gracias a su ingenio e instinto.", 
         fecha: "2010", 
         tags: "Acción, Ciencia ficción y Aventura",
         etiqueta: "",
-        coincidencia: "6.9/10",
+        coincidencia: "7.9/10",
         calidad: "HD"
     },
     {
@@ -2907,6 +2907,20 @@ const baseDeDatos = [
         video: "https://CINEMAX.b-cdn.net/Cinemax/PNTRNGR-1080.mkv", 
         descripcion: "T’Challa enfrenta a un enemigo que amenaza Wakanda y el mundo entero.", 
         fecha: "2018", 
+        tags: "Acción, Ciencia ficción y Aventura",
+        etiqueta: "Estreno",
+        coincidencia: "7.4/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P227", 
+        titulo: "Doctor Strange", 
+        poster: "https://image.tmdb.org/t/p/original/drbrMcU7oDleH0wl9MyRJr23C9h.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/qUv51IFUvVRAP2379ThmA3eLJx6.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/PNTRNGR-1080.mkv", 
+        descripcion: "Tras un accidente, Stephen Strange descubre un enclave místico y combate fuerzas oscuras como hechicero poderoso.", 
+        fecha: "2016", 
         tags: "Acción, Ciencia ficción y Aventura",
         etiqueta: "Estreno",
         coincidencia: "7.4/10",
