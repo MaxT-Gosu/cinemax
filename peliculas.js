@@ -2954,4 +2954,18 @@ const baseDeDatos = [
         coincidencia: "7.2/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P230", 
+        titulo: "Maligno", 
+        poster: "https://image.tmdb.org/t/p/original/i3mbctfBXu3hgdUyAEzT3PVvEsa.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/eG58uvQKZFAFxAFYC01HWMibRfa.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/MLGN21-1080.mkv", 
+        descripcion: "Madison descubre que sus pesadillas paralizantes son aterradores hechos reales.", 
+        fecha: "2021", 
+        tags: "Una nueva visión del terror.",
+        etiqueta: "Estreno",
+        coincidencia: "7.0/10",
+        calidad: "HD"
+    },
 ];
