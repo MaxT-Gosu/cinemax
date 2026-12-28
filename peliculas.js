@@ -2968,4 +2968,18 @@ const baseDeDatos = [
         coincidencia: "7.0/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P231", 
+        titulo: "El callejón de las almas perdidas", 
+        poster: "https://image.tmdb.org/t/p/original/slpk3LF8qHcdqujx5gIj6aU2oM0.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/fIlVvcmfjmbnWSjG9yZkRy9FAmE.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/ELCLLJNDLAPRD-1080.mkv", 
+        descripcion: "Un buscavidas se compincha con una pitonisa para engañar a la gente y conseguir dinero... Remake del film "El callejón de las almas perdidas"", 
+        fecha: "2022", 
+        tags: "Hombre o bestia.",
+        etiqueta: "Estreno",
+        coincidencia: "7.5/10",
+        calidad: "HD"
+    },
 ];
