@@ -3018,10 +3018,38 @@ const baseDeDatos = [
         bg: "https://image.tmdb.org/t/p/original/spX24qDxnhauwjrohp9GxbINsWK.jpg", 
         video: "https://CINEMAX.b-cdn.net/Cinemax/LSJGSDLHMB2ENLLM131080.mkv", 
         descripcion: "Panem controla doce distritos aislados y exige tributos juveniles para una lucha televisada a muerte; Katniss sustituye a su hermana y compite.", 
-        fecha: "2012", 
+        fecha: "2013", 
         tags: "Ciencia ficción, Aventura, Acción y Suspense",
         etiqueta: "Estreno",
-        coincidencia: "7.2/10",
+        coincidencia: "7.5/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P235", 
+        titulo: "Los Juegos del Hambre: Sinsajo - Parte 1", 
+        poster: "https://image.tmdb.org/t/p/original/r9EOSb8iibYFRX6UFkI6KzJuK55.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/bYsYSoGLztlcLGQToCRbTQk78Ur.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/LSJGSDLHMB3SPRT1141080.mkv", 
+        descripcion: "Katniss lidera la rebelión desde el Distrito 13, mientras lucha por salvar a Peeta y liberar Panem definitivamente.", 
+        fecha: "2014", 
+        tags: "Ciencia ficción, Aventura, Acción y Suspense",
+        etiqueta: "Estreno",
+        coincidencia: "6.8/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P236", 
+        titulo: "Los Juegos del Hambre: Sinsajo - Parte 2", 
+        poster: "https://image.tmdb.org/t/p/original/2CTVTzlpZBRowvc0tCxmAcVXDRf.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/vUGCs9wwQdJaPAuft0gCbhR2v32.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/LSJGSDLHMB4SPRT2151080.mkv", 
+        descripcion: "Katniss, junto a Gale, Finnick y Peeta, abandona el Distrito 13 para enfrentarse al presidente Snow y arriesgar su vida en una nación en guerra.", 
+        fecha: "2015", 
+        tags: "Ciencia ficción, Aventura, Acción y Suspense",
+        etiqueta: "Estreno",
+        coincidencia: "6.9/10",
         calidad: "HD"
     },
 ];
