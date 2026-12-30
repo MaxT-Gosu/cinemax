@@ -2996,4 +2996,18 @@ const baseDeDatos = [
         coincidencia: "7.6/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P233", 
+        titulo: "Los Juegos del Hambre", 
+        poster: "https://image.tmdb.org/t/p/original/bVy3jbLH2dpqcqBYZLjQAEoyjGT.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/3Fo43FYOxeazAVecZBQfzT31zAW.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/LSJGSDLHMB1121080.mkv", 
+        descripcion: "Panem controla doce distritos aislados y exige tributos juveniles para una lucha televisada a muerte; Katniss sustituye a su hermana y compite.", 
+        fecha: "2012", 
+        tags: "Ciencia ficción, Aventura, Acción y Suspense",
+        etiqueta: "Estreno",
+        coincidencia: "7.2/10",
+        calidad: "HD"
+    },
 ];
