@@ -2866,7 +2866,7 @@ const baseDeDatos = [
         descripcion: "Peter Quill reúne a inadaptados espaciales para proteger una esfera poderosa, enfrentarse a Ronan y salvar la galaxia.", 
         fecha: "2014", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "8.1/10",
         calidad: "HD"
     },
@@ -2880,7 +2880,7 @@ const baseDeDatos = [
         descripcion: "Los Guardianes enfrentan amenazas, descubren orígenes y fortalecen su familia cósmica unida.", 
         fecha: "2017", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.6/10",
         calidad: "HD"
     },
@@ -2894,7 +2894,7 @@ const baseDeDatos = [
         descripcion: "Los Guardianes arriesgan su futuro al enfrentarse al pasado de Rocket para salvarlo.", 
         fecha: "2023", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.9/10",
         calidad: "HD"
     },
@@ -2908,7 +2908,7 @@ const baseDeDatos = [
         descripcion: "T’Challa enfrenta a un enemigo que amenaza Wakanda y el mundo entero.", 
         fecha: "2018", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.4/10",
         calidad: "HD"
     },
@@ -2922,7 +2922,7 @@ const baseDeDatos = [
         descripcion: "Tras un accidente, Stephen Strange descubre un enclave místico y combate fuerzas oscuras como hechicero poderoso.", 
         fecha: "2016", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.4/10",
         calidad: "HD"
     },
@@ -2936,7 +2936,7 @@ const baseDeDatos = [
         descripcion: "Supervillanos reclutados enfrentan una misión mortal y sus oscuros pasados.", 
         fecha: "2025", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.3/10",
         calidad: "HD"
     },
@@ -2950,7 +2950,7 @@ const baseDeDatos = [
         descripcion: "Doctor Strange explora realidades alternativas con aliados místicos para enfrentar a un misterioso adversario.", 
         fecha: "2022", 
         tags: "Acción, Ciencia ficción y Aventura",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.2/10",
         calidad: "HD"
     },
@@ -2964,7 +2964,7 @@ const baseDeDatos = [
         descripcion: "Madison descubre que sus pesadillas paralizantes son aterradores hechos reales.", 
         fecha: "2021", 
         tags: "Una nueva visión del terror.",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.0/10",
         calidad: "HD"
     },
@@ -2978,8 +2978,22 @@ const baseDeDatos = [
         descripcion: "Un buscavidas se compincha con una pitonisa para engañar a la gente y conseguir dinero... Remake del film El callejón de las almas perdidas", 
         fecha: "2022", 
         tags: "Hombre o bestia.",
-        etiqueta: "Estreno",
+        etiqueta: "",
         coincidencia: "7.5/10",
+        calidad: "HD"
+    },
+    {
+	 
+        id: "P232", 
+        titulo: "Los juegos del hambre: Amanecer en la cosecha", 
+        poster: "https://image.tmdb.org/t/p/original/dvfVU8EtzruOWBNizoIFE0clnLc.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/cgL1VMhrlgy0mdOMM1w1uV9kEsz.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/LSJGSDLHMBRAELC261080.mkv", 
+        descripcion: "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.", 
+        fecha: "2026", 
+        tags: "Rompe el sistema. Cambia las reglas del juego.",
+        etiqueta: "Estreno",
+        coincidencia: "7.6/10",
         calidad: "HD"
     },
 ];
