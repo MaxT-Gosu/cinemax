@@ -3010,4 +3010,18 @@ const baseDeDatos = [
         coincidencia: "7.2/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P234", 
+        titulo: "Los Juegos del Hambre: En llamas", 
+        poster: "https://image.tmdb.org/t/p/original/jUXt4cPQB5dLmrAXqjPHlfzvAZ3.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/spX24qDxnhauwjrohp9GxbINsWK.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/LSJGSDLHMB2ENLLM131080.mkv", 
+        descripcion: "Panem controla doce distritos aislados y exige tributos juveniles para una lucha televisada a muerte; Katniss sustituye a su hermana y compite.", 
+        fecha: "2012", 
+        tags: "Ciencia ficción, Aventura, Acción y Suspense",
+        etiqueta: "Estreno",
+        coincidencia: "7.2/10",
+        calidad: "HD"
+    },
 ];
