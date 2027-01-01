@@ -3052,4 +3052,18 @@ const baseDeDatos = [
         coincidencia: "6.9/10",
         calidad: "HD"
     },
+    {
+	 
+        id: "P237", 
+        titulo: "Vengadores: Doomsday", 
+        poster: "https://image.tmdb.org/t/p/original/zhYu1P6AloNRVYS6O89sEEpruy1.jpg", 
+        bg: "https://image.tmdb.org/t/p/original/s4v0UX1anfXm0UvloLsTTJ4v222.jpg", 
+        video: "https://CINEMAX.b-cdn.net/Cinemax/donday.mkv", 
+        descripcion: "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.", 
+        fecha: "2026", 
+        tags: "Ciencia ficción, Aventura, Acción y Suspense",
+        etiqueta: "Estreno",
+        coincidencia: "6.1/10",
+        calidad: "HD"
+    },
 ];
